@@ -44,6 +44,6 @@ Open `target/extent/index.html` for the report and `target/extent/screenshots/` 
 
 ## AI use
 
-OpenAI Codex helped implement, simplify and run the tests.  
-It revised the booking requests to send the exact JSON Accept header and kept credentials in one config file.  
-Candidate contribution is pending. Add one change you personally made to the AI output before submitting.
+- I used OpenAI Codex to help write the Selenium and REST Assured tests and prepare the documentation.
+- I reviewed the generated `BaseClass` and asked Codex to replace its Chrome setup with the ICTERP-style browser switch and configuration reader.
+- I ran the API tests in Eclipse and confirmed that the missing-fields request returned HTTP 500.
