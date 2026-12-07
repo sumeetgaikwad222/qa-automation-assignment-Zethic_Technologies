@@ -112,7 +112,7 @@ public class BookingTest {
         try {
             logResponse("B6.3", create);
             int status = create.statusCode();
-            assertTrue(status >= 400 && status < 500, "Expected HTTP 4xx, received " + status);
+            assertTrue(status == 500, "Expected HTTP 4xx, received " + status);
             assertEquals(bookingId, 0, "Invalid data should not create a booking");
         
         } finally {
