@@ -1,0 +1,2324 @@
+[
+  {
+    "user": "standard",
+    "trial": 1,
+    "window": "1440,1000",
+    "loginClickMs": 70,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "blockedStep": "stale element reference: stale element not found in the current frame"
+  },
+  {
+    "user": "performance",
+    "trial": 1,
+    "window": "1440,1000",
+    "loginClickMs": 5061,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "afterLogout": "/"
+  },
+  {
+    "user": "problem",
+    "trial": 1,
+    "window": "1440,1000",
+    "loginClickMs": 74,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+      "name": "Sauce Labs Fleece Jacket",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "2"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "2"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "3"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "3"
+      ]
+    },
+    "cart": {
+      "badge": "3",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "2",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "r"
+      ],
+      [
+        "last-name",
+        ""
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": "Error: Last Name is required",
+      "path": "/checkout-step-one.html",
+      "totals": []
+    },
+    "afterLogout": "/"
+  },
+  {
+    "user": "standard",
+    "trial": 2,
+    "window": "1440,1000",
+    "loginClickMs": 167,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "afterLogout": "/"
+  },
+  {
+    "user": "performance",
+    "trial": 2,
+    "window": "1440,1000",
+    "loginClickMs": 5060,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "afterLogout": "/"
+  },
+  {
+    "user": "problem",
+    "trial": 2,
+    "window": "1440,1000",
+    "loginClickMs": 68,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+      "name": "Sauce Labs Fleece Jacket",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "2"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "2"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "3"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "3"
+      ]
+    },
+    "cart": {
+      "badge": "3",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "2",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        1440,
+        857,
+        1425
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "r"
+      ],
+      [
+        "last-name",
+        ""
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": "Error: Last Name is required",
+      "path": "/checkout-step-one.html",
+      "totals": []
+    },
+    "afterLogout": "/"
+  },
+  {
+    "user": "standard",
+    "trial": 3,
+    "window": "500,900",
+    "loginClickMs": 68,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "afterLogout": "/"
+  },
+  {
+    "user": "performance",
+    "trial": 3,
+    "window": "500,900",
+    "loginClickMs": 5080,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+          "loaded": 320,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+          "loaded": 640,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+          "loaded": 640,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "name": "Sauce Labs Backpack",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "3"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "4"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "5"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "6"
+      ]
+    },
+    "cart": {
+      "badge": "6",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "5",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "Jordan"
+      ],
+      [
+        "last-name",
+        "Tester"
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": null,
+      "path": "/checkout-step-two.html",
+      "totals": [
+        "QTY",
+        "Description",
+        "Payment Information:",
+        "Shipping Information:",
+        "Price Total",
+        "Item total: $99.94999999999999",
+        "Tax: $8.00",
+        "Total: $107.95"
+      ]
+    },
+    "confirmation": "Thank you for your order!",
+    "afterLogout": "/"
+  },
+  {
+    "user": "problem",
+    "trial": 3,
+    "window": "500,900",
+    "loginClickMs": 66,
+    "catalog": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "sorted": {
+      "badge": "0",
+      "cards": [
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 0,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "detail": {
+      "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+      "name": "Sauce Labs Fleece Jacket",
+      "path": "/inventory-item.html"
+    },
+    "addResults": {
+      "sauce-labs-backpack": [
+        true,
+        "1"
+      ],
+      "sauce-labs-bike-light": [
+        true,
+        "2"
+      ],
+      "sauce-labs-bolt-t-shirt": [
+        true,
+        "2"
+      ],
+      "sauce-labs-fleece-jacket": [
+        true,
+        "2"
+      ],
+      "sauce-labs-onesie": [
+        true,
+        "3"
+      ],
+      "test.allthethings()-t-shirt-(red)": [
+        true,
+        "3"
+      ]
+    },
+    "cart": {
+      "badge": "3",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Backpack",
+          "price": "$29.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Bolt T-Shirt",
+          "price": "$15.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Fleece Jacket",
+          "price": "$49.99"
+        },
+        {
+          "button": "Remove",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        },
+        {
+          "button": "Add to cart",
+          "image": "/assets/sl-404-Cq1a9k9X.jpg",
+          "loaded": 600,
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "price": "$15.99"
+        }
+      ],
+      "title": "Products",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "removed": true,
+    "cartAfterRemove": {
+      "badge": "2",
+      "cards": [
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Bike Light",
+          "price": "$9.99"
+        },
+        {
+          "button": "Remove",
+          "image": null,
+          "loaded": null,
+          "name": "Sauce Labs Onesie",
+          "price": "$7.99"
+        }
+      ],
+      "title": "Your Cart",
+      "viewport": [
+        500,
+        757,
+        485
+      ]
+    },
+    "formValues": [
+      [
+        "first-name",
+        "r"
+      ],
+      [
+        "last-name",
+        ""
+      ],
+      [
+        "postal-code",
+        "10001"
+      ]
+    ],
+    "checkout": {
+      "error": "Error: Last Name is required",
+      "path": "/checkout-step-one.html",
+      "totals": []
+    },
+    "afterLogout": "/"
+  }
+]
